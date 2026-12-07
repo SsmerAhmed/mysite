@@ -9,3 +9,10 @@ __pycache__/
 .env
 my_report/
 b64.txt
+
+# Sensitive local session and forensic data
+.wwebjs_auth/
+my_report/
+b64.txt
+.env
+*.session
