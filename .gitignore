@@ -1,0 +1,11 @@
+node_modules/
+.env
+.wwebjs_auth/
+.wwebjs_cache/
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+__pycache__/
+.env
+my_report/
+b64.txt
